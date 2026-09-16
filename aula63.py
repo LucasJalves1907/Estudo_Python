@@ -48,3 +48,5 @@ if cpf_client == cpf_calculo:
     print('Cpf enviado pelo usuário é válido')
 else:
     print('Cpf inválido')
+
+print("a")
