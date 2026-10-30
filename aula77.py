@@ -53,3 +53,5 @@ for pergunta in perguntas:
 
 print("Você acertou ",qtd_acertos,"de ", len(perguntas),"perguntas.")
 
+
+#NAO SEI OQ TA ERRADO
